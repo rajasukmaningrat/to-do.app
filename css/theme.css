@@ -1,0 +1,46 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+    --bg-color: #f7efe8;
+    --surface-color: #ffffffff;
+    --text-color: #3d3d3d;
+    --text-muted: #7a7a7a;
+    --primary-color: #d88b7c;
+    --primary-hover: #c97463;
+    --low-color: #7BBF8E;
+    --medium-color: #E2B45A;
+    --high-color: #D97A7A;
+    --border-color: #ddd;
+    --shadow-sm: 0 2px 6px rgba(0,0,0,.08);
+    --shadow-lg: 0 15px 35px rgba(0,0,0, .15);
+    --shadow-md: 0 8px 20px rgba(0,0,0,.10);
+    --radius:12px;
+    --font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    font-family: var(--font-family);
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+button{
+  cursor: pointer;
+  border: none;
+}
+input,
+textarea,
+select,
+button{
+  font: inherit;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}

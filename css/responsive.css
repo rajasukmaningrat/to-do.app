@@ -1,0 +1,66 @@
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px){
+    .app-container{
+      max-width: 100%;
+      padding: 1.2rem;
+    }
+
+    .app-main{
+      grid-template-columns: 1fr;
+    }
+
+    .header-title h1{
+      font-size: 1.7rem;
+    }
+
+    .control-group{
+      flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-top{
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .current-date{
+      text-align: left;
+    }
+
+    .profile-img{
+      width: 56px;
+      height: 56px;
+    }
+
+    .user-info h2{
+      font-size: 1rem;
+    }
+
+    .user-info p{
+      font-size: .85rem;
+    }
+
+    #btn-tambah{
+      width: 100%;
+    }
+
+    .stats{
+      grid-template-columns: 1fr;
+    }
+
+    .todo-card{
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .todo-action{
+      width: 100%;
+      justify-content: flex-end;
+    }
+
+    .btn-danger{
+      font-size: .9rem;
+    }
+
+}
